@@ -30,7 +30,7 @@ Follow these steps to reproduce this exact repository locally.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/arshie-portfolio.git
+git clone https://github.com/agusrajuthaliyan/Arshid-Portfolio.git
 cd arshie-portfolio
 ```
 
