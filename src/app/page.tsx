@@ -94,9 +94,9 @@ export default function Home() {
               <div className="w-14 h-14 rounded-full bg-[#030303] flex items-center justify-center border border-white/10 mb-8 text-purple-400 group-hover:scale-110 group-hover:shadow-[0_0_20px_rgba(168,85,247,0.3)] transition-all duration-500 ease-out">
                 <Music size={26} strokeWidth={1.5} />
               </div>
-              <h3 className="text-2xl font-bold text-white mb-4 tracking-tight">Original Releases</h3>
+              <h3 className="text-2xl font-bold text-white mb-4 tracking-tight">Cover Song Uploads</h3>
               <p className="text-neutral-400 font-light leading-relaxed">
-                Released the original single <span className="text-white font-medium">"PooveSem Poove"</span> on Apple Music and Spotify (Dec 2023). Handled all aspects from composition to final mastering.
+                Uploaded a cover of <span className="text-white font-medium">"PooveSem Poove"</span> on Apple Music and Spotify (Dec 2023). Took it from arrangement through performance and final mastering.
               </p>
             </div>
           </motion.div>
